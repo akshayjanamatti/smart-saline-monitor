@@ -20,5 +20,5 @@ An IoT-based system to monitor saline bottle levels using weight sensors and sen
 ## ⚡ How to Run
 1. Clone this repo:
    ```bash
-   git clone https://github.com/akshayjanamatti/smart-saline-monitor.git
+   git clone https://github.com/akshay-janamatti/smart-saline-monitor.git
 
